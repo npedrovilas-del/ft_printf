@@ -74,4 +74,4 @@ Research: Utilized technical blogs (GeeksforGeeks) to master the implementation 
 
 Logic & Implementation: Leveraged existing functions from previous projects (Libft) for basic utilities and developed new conversion logic based on text manipulation principles.
 
-Optimization: Employed AI tools to refine the project's documentation (README) and to identify potential edge cases within the printf specification.
+Optimization: Employed AI tools to refine the project's documentation (README).
